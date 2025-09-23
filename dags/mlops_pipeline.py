@@ -27,7 +27,7 @@ from monitor_model import monitor_model
 default_args = {
     'owner': 'mlops-demo',
     'depends_on_past': False,
-    'start_date': datetime(2025, 9, 15),
+    'start_date': datetime(2025, 9, 20),
     'email_on_failure': False,
     'email_on_retry': False,
     'retries': 1,
